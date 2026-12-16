@@ -1,82 +1,50 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/antalya-night.webp">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/antalya-day.webp">
+    <img src="./assets/antalya-day.webp" width="100%" alt="efekurucay · AI Product Engineer · A sailboat off the coast of Antalya">
+  </picture>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/efekurucay24/)
-[![Website](https://img.shields.io/badge/🌐_efekurucay.com-0d1117?style=flat&logoColor=white)](https://www.efekurucay.com/)
-[![Twitter](https://img.shields.io/badge/@efekurucay24-00c896?style=flat&logo=x&logoColor=black)](https://x.com/efekurucay24)
-[![Archive](https://img.shields.io/badge/Archive_Org-efekurucay--archive-1a4a3a?logo=github&logoColor=white)](https://github.com/efekurucay-archive)
-[![Email](https://img.shields.io/badge/contact@efekurucay.com-333?style=flat&logo=gmail&logoColor=00c896)](mailto:contact@efekurucay.com)
+<p align="center">
+  <a href="https://efekurucay.com/">Website</a> ·
+  <a href="https://efekurucay.com/en/archive/">Writing</a> ·
+  <a href="https://efekurucay.com/en/cv/">CV</a> ·
+  <a href="https://www.linkedin.com/in/efekurucay24/">LinkedIn</a> ·
+  <a href="https://x.com/efekurucay24">X</a> ·
+  <a href="mailto:contact@efekurucay.com">Email</a>
+</p>
 
-</div>
+I co-founded [Lycian](https://lycian.app/), a software studio in Antalya, Türkiye. I study computer engineering at Akdeniz University, where I started [AkdenizOS](https://akdenizos.org/) to bring local developers together.
 
----
+### Working across coding agents
 
-## 👋 About Me
+I switch between Claude Code, Codex, OpenCode, and Pi. I want my tools and my work to come with me.
 
-> *"Great minds discuss ideas. Average minds discuss events. Small minds discuss people."*
-> — Henry Thomas Buckle
+<a href="https://github.com/efekurucay/usethatharness"><img align="absmiddle" width="23" alt="" src="./assets/harness.svg"> &nbsp;<strong>Use That Harness</strong></a> · [Try the CLI ↗](https://efekurucay.com/usethatharness/#play)<br>One local CLI lets agents find skills, run MCP tools, and search project docs on demand.
 
-I'm a **Computer Science & Engineering student** (4th year, Akdeniz University) and an **AI Product Engineer** based in Antalya, Turkey 🇹🇷. I build tools at the intersection of **AI**, **developer experience**, and **real-world utility** — from CLI apps to full productivity ecosystems.
+<a href="https://github.com/efekurucay/usethatspace"><img align="absmiddle" width="23" alt="" src="./assets/space.svg"> &nbsp;<strong>Use That Space</strong></a> · [Try the demo ↗](https://efekurucay.com/usethatspace/#demo)<br>Start a report in Claude, turn it into a dashboard in Codex, and share it from your own server.
 
-- 🧪 Part‑time **Software Engineer @ SANTSG** (R&D, .NET MVC, React)
-- 🧑‍💻 Part‑time **AI Product Engineer @ RTN Tech** (AI Memory, AI Tools, MCP's, Graph DB) 
-- 🌐 **Founder** of [AkdenizOS](https://akdenizos.github.io/) - open-source academic launchpad for Akdeniz University CSE
-- 🦒 Creator of [GiraffeGraph](https://github.com/GiraffeGraph) — open-source graph db generator
-- 🔭 Currently building: **MADDE** & **efeos**
-- 💬 Ask me about: AI tooling, LLM protocols, DX, Technical Product Management, any ideas
-- 📫 Reach me: [efekurucay.com](https://www.efekurucay.com/) · contact@efekurucay.com
+### More screen, less scrolling
 
----
+<a href="https://github.com/efekurucay/usethatscreen"><img align="absmiddle" width="23" alt="" src="./assets/screen.png"> &nbsp;<strong>Use That Screen</strong></a> · [Setup guide ↗](https://usethatscreen.com/)<br>Turn an Android phone or tablet into a second monitor or pen tablet for a Mac or Windows PC.
 
-## 🚀 Featured Projects
+<a href="https://github.com/efekurucay/grod"><img align="absmiddle" width="23" alt="" src="./assets/grod.svg"> &nbsp;<strong>grod</strong></a> · [How it works ↗](https://grod.efekurucay.com/)<br>Scroll for a minute and grod asks you to pause. Keep scrolling and the pauses get longer.
 
-| Project | Description |
-|---|---|
-| 🖥️ [anydisplay](https://github.com/efekurucay/anydisplay) | Turn any Android phone or tablet into a second monitor, touch screen and pen tablet for Mac and Windows · [site](https://www.efekurucay.com/en/2026/10/anydisplay/) |
-| 📡 [nfcraft](https://github.com/efekurucay/nfcraft) | Modern NFC toolkit for Android: read, write, automate and emulate NFC tags · [site](https://www.efekurucay.com/en/2026/10/nfcraft/) |
-| 🧠 [RLeon](https://github.com/efekurucay/RLeon) | Local-first macOS app with on-device speech/OCR, local Ollama chat, and native tool calling |
-| 📚 [gitdex](https://github.com/efekurucay/gitdex) | Make a whole repo understandable for LLMs |
-| 🛠️ [tam-cli](https://github.com/efekurucay/tam-cli) | macOS terminal alias manager with SwiftUI interface |
-| 📞 [callscoot](https://github.com/efekurucay/callscoot) | Turn a Linux laptop into a Bluetooth call deck for an Android phone |
-| 🎓 [cse-akdeniz-lec](https://github.com/efekurucay/cse-akdeniz-lec) | Best resource for Akdeniz University CSE students |
+<details>
+<summary><b>More projects and experiments</b></summary>
 
-> 📦 More → [all repositories](https://github.com/efekurucay?tab=repositories) · hobby projects & full commit history → [efekurucay-archive](https://github.com/efekurucay-archive)
+- [GiraffeGraph](https://efekurucay.com/en/giraffe/) maps connections between people mentioned in a text. I’m building it with two classmates for our final project.
+- [Evidence Under Budget](https://github.com/efekurucay/evidence-under-budget) tests small local language models under memory, latency, and token limits.
+- [OpenSilence](https://github.com/efekurucay/opensilence) explores silent speech recognition.
+- [docentic](https://github.com/efekurucay/docentic) powers the assistant on my website. It searches the pages to answer questions.
+- [callscoot](https://github.com/efekurucay/callscoot) turns a Linux laptop into a Bluetooth call deck for Android.
+- [nfcraft](https://github.com/efekurucay/nfcraft) reads, writes, and automates NFC tags on Android.
+- [RLeon](https://github.com/efekurucay/RLeon) combines local speech recognition, OCR, and Ollama on macOS.
+- [gitdex](https://github.com/efekurucay/gitdex) prepares a repository for a language model to read.
+- [tam-cli](https://github.com/efekurucay/tam-cli) helps me find the shell aliases I keep forgetting.
+- [Akdeniz CSE](https://github.com/efekurucay/cse-akdeniz-lec) indexes open course materials for our department.
 
----
+[All repositories](https://github.com/efekurucay?tab=repositories) · [Project archive](https://github.com/efekurucay-archive)
 
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/python-0d1117?style=for-the-badge&logo=python&logoColor=00c896)
-![TypeScript](https://img.shields.io/badge/typescript-0d1117?style=for-the-badge&logo=typescript&logoColor=00c896)
-![JavaScript](https://img.shields.io/badge/javascript-0d1117?style=for-the-badge&logo=javascript&logoColor=00c896)
-![Java](https://img.shields.io/badge/java-0d1117?style=for-the-badge&logo=openjdk&logoColor=00c896)
-![Swift](https://img.shields.io/badge/swift-0d1117?style=for-the-badge&logo=swift&logoColor=00c896)
-![React Native](https://img.shields.io/badge/react_native-0d1117?style=for-the-badge&logo=react&logoColor=00c896)
-![Supabase](https://img.shields.io/badge/supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=00c896)
-![Deno](https://img.shields.io/badge/deno-0d1117?style=for-the-badge&logo=deno&logoColor=00c896)
-![Spring Boot](https://img.shields.io/badge/spring_boot-0d1117?style=for-the-badge&logo=springboot&logoColor=00c896)
-![Firebase](https://img.shields.io/badge/firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=00c896)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=efekurucay&theme=dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00c896&icon_color=00c896&text_color=ffffff" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=efekurucay&theme=dark&hide_border=true&background=0d1117&ring=00c896&fire=00c896&currStreakLabel=00c896" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=efekurucay&theme=dark&hide_border=true&layout=compact&bg_color=0d1117&title_color=00c896&text_color=ffffff&langs_count=8" height="150"/>
-
-</div>
-
----
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
-[![Visit Count](https://visitcount.itsvg.in/api?id=efekurucay&icon=5&color=6)](https://visitcount.itsvg.in)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c896,50:1a4a3a,100:0d1117&height=100&section=footer" width="100%"/>
-
-</div>
+</details>
