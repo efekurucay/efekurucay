@@ -17,6 +17,8 @@
 
 I co-founded [Lycian](https://lycian.app/), a software studio in Antalya, Türkiye. I study computer engineering at Akdeniz University, where I started [AkdenizOS](https://akdenizos.org/) to bring local developers together.
 
+At **SAN TSG**, I build booking software for travel agencies. At **Retina Digital**, I work on Muid, a mobile AI guide that cites its sources.
+
 ### Working across coding agents
 
 I switch between Claude Code, Codex, OpenCode, and Pi. I want my tools and my work to come with me.
