@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/antalya-night.webp">
     <source media="(prefers-color-scheme: light)" srcset="./assets/antalya-day.webp">
-    <img src="./assets/antalya-day.webp" width="100%" alt="efekurucay · AI Product Engineer · A sailboat off the coast of Antalya">
+    <img src="./assets/antalya-day.webp" width="100%" alt="efekurucay · Product Engineer · A sailboat off the coast of Antalya">
   </picture>
 </p>
 
