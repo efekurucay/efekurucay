@@ -19,15 +19,11 @@ I co-founded [Lycian](https://lycian.app/), a software studio in Antalya, Türki
 
 At **SAN TSG**, I build booking software for travel agencies. At **Retina Digital**, I work on Muid, a mobile AI guide that cites its sources.
 
-### Working across coding agents
-
-I switch between Claude Code, Codex, OpenCode, and Pi. I want my tools and my work to come with me.
+### Selected projects
 
 <a href="https://github.com/efekurucay/usethatharness"><img align="absmiddle" width="23" alt="" src="./assets/harness.svg"> &nbsp;<strong>Use That Harness</strong></a> · [Try the CLI ↗](https://efekurucay.com/usethatharness/#play)<br>One local CLI lets agents find skills, run MCP tools, and search project docs on demand.
 
-<a href="https://github.com/efekurucay/usethatspace"><img align="absmiddle" width="23" alt="" src="./assets/space.svg"> &nbsp;<strong>Use That Space</strong></a> · [Try the demo ↗](https://efekurucay.com/usethatspace/#demo)<br>Start a report in Claude, turn it into a dashboard in Codex, and share it from your own server.
-
-### More screen, less scrolling
+<a href="https://github.com/efekurucay/usethatspace"><img align="absmiddle" width="23" alt="" src="./assets/space.svg"> &nbsp;<strong>Use That Space</strong></a> · [Try the demo ↗](https://efekurucay.com/usethatspace/#demo)<br>Work on reports and dashboards offline. Share one version from your server and keep later edits private.
 
 <a href="https://github.com/efekurucay/usethatscreen"><img align="absmiddle" width="23" alt="" src="./assets/screen.png"> &nbsp;<strong>Use That Screen</strong></a> · [Setup guide ↗](https://usethatscreen.com/)<br>Turn an Android phone or tablet into a second monitor or pen tablet for a Mac or Windows PC.
 
