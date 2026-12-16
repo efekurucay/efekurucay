@@ -27,12 +27,13 @@ At **SAN TSG**, I build booking software for travel agencies. At **Retina Digita
 
 <a href="https://github.com/efekurucay/usethatscreen"><img align="absmiddle" width="23" alt="" src="./assets/screen.png"> &nbsp;<strong>Use That Screen</strong></a> · [Setup guide ↗](https://usethatscreen.com/)<br>Turn an Android phone or tablet into a second monitor or pen tablet for a Mac or Windows PC.
 
+<a href="https://github.com/GiraffeGraph/giraffegraph"><img align="absmiddle" width="23" alt="" src="./assets/giraffe.png"> &nbsp;<strong>GiraffeGraph</strong></a> · [Project site ↗](https://giraffegraph.com/)<br>Two classmates and I are building a tool to map relationships in text and check each link against its source.
+
 <a href="https://github.com/efekurucay/grod"><img align="absmiddle" width="23" alt="" src="./assets/grod.svg"> &nbsp;<strong>grod</strong></a> · [How it works ↗](https://grod.efekurucay.com/)<br>Scroll for a minute and grod asks you to pause. Keep scrolling and the pauses get longer.
 
 <details>
 <summary><b>More projects and experiments</b></summary>
 
-- [GiraffeGraph](https://efekurucay.com/en/giraffe/) maps connections between people mentioned in a text. I’m building it with two classmates for our final project.
 - [Evidence Under Budget](https://github.com/efekurucay/evidence-under-budget) tests small local language models under memory, latency, and token limits.
 - [OpenSilence](https://github.com/efekurucay/opensilence) explores silent speech recognition.
 - [docentic](https://github.com/efekurucay/docentic) powers the assistant on my website. It searches the pages to answer questions.
